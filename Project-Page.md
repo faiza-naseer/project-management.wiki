@@ -37,41 +37,41 @@ Open the html by double-clicking the html file
 ## Dashboard
 The dashboard is the nerve center of the Project Management Tool. Here, users can find:
 
-* ### Task Status Dials: Circular gauges representing the distribution of tasks across various statuses (e.g., Open, In Progress, Blocked, Done).
-* ### Resource Distribution Graph: A donut chart displaying the allocation of different roles in the project (e.g., Frontend, Backend, QA).
+* Task Status Dials: Circular gauges representing the distribution of tasks across various statuses (e.g., Open, In Progress, Blocked, Done).
+* Resource Distribution Graph: A donut chart displaying the allocation of different roles in the project (e.g., Frontend, Backend, QA).
 
 Each component on the dashboard is interactive, offering drill-down capabilities to view tasks in detail.
 
 ## Task Management
 Tasks are the fundamental units within our tool. They can be created, assigned, and transitioned between statuses. The Task Management module provides features such as:
 
-* ### Task Creation: Define new tasks with titles, descriptions, and assignees.
-* ### Progress Tracking: Update and monitor the progress of tasks through predefined statuses.
-* ### Time Logging: Record the time spent on tasks for accurate project tracking and resource management.
+* Task Creation: Define new tasks with titles, descriptions, and assignees.
+* Progress Tracking: Update and monitor the progress of tasks through predefined statuses.
+* Time Logging: Record the time spent on tasks for accurate project tracking and resource management.
 
 ## Resource Allocation
 Understanding the distribution of human resources is crucial. The Resource Allocation module provides insights into:
 
-* ### Role Distribution: Shows how many individuals are allocated to different roles within the project.
-* ### Capacity Planning: Helps to manage workloads and identify areas where additional resources may be needed.
+* Role Distribution: Shows how many individuals are allocated to different roles within the project.
+* Capacity Planning: Helps to manage workloads and identify areas where additional resources may be needed.
 
 
 # Contribution Guidelines
 The success of the Project Management Tool relies on the active contributions and feedback from its users. If you're looking to contribute, here are some steps to follow:
 
-1. ### Fork the Repository: Create a personal fork of the project on GitHub.
-2. ### Create a Feature Branch: Make changes in a specific branch dedicated to the feature or fix.
+1. Fork the Repository: Create a personal fork of the project on GitHub.
+2. Create a Feature Branch: Make changes in a specific branch dedicated to the feature or fix.
 ```src
 git checkout -b feature-1
 ```
-3. ### Commit Changes: Use clear, concise commit messages that describe the modifications.
+3. Commit Changes: Use clear, concise commit messages that describe the modifications.
 ```src
 git commit -am 'adding feature'
 ```
-4. ### Push to Your Fork: Upload your branch to GitHub.
+4. Push to Your Fork: Upload your branch to GitHub.
 ```src
 git push origin feature-1
 ```
-5. ### Open a Pull Request: Initiate a discussion about your contribution by opening a pull request.
+5. Open a Pull Request: Initiate a discussion about your contribution by opening a pull request.
 
 When contributing, keep in mind the coding standards and practices established by the project maintainers. Adhere to the coding conventions and include
